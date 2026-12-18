@@ -1,9 +1,9 @@
 [{
   "id": 1,
-  "name": "무나물",
+  "name": "콩나물",
   "description": "푹 익혀서 먹기 편해요",
-  "price": 2800,
-  "main_img": "img/01_banchan/banchan1.jpg"
+  "price": 500,
+  "main_img": "img/01_banchan/콩나물.jpg"
 },{
   "id": 2,
   "name": "미역줄기볶음",
