@@ -3,7 +3,7 @@
   "name": "[우주인피자] 허니 고르곤졸라",
   "description": "달콤한 꿀과 진한 치즈의 조화",
   "price": 8925,
-  "main_img": "img/01_banchan/고르곤졸라.jpg"
+  "main_img": "img/01_banchan/고르곤졸라.jpeg"
 },{
   "id": 2,
   "name": "[콜린스 다이닝] 바지락 술찜 파스타",
@@ -33,7 +33,7 @@
   "name": "[세타필] 모이스춰라이징 저자극 고보습 로션",
   "description": "민감한 피부에도 편안하고 촉촉하게",
   "price": 15900,
-  "main_img": "img/01_banchan/세타필.jpg"
+  "main_img": "img/01_banchan/세타필.png"
 },{
   "id": 7,
   "name": "[일리윤] 세라마이드 아토 로션",

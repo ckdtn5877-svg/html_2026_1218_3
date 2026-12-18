@@ -158,7 +158,7 @@
   </main>
 
   <script>
-    fetch("https://ckdtn5877-svg.github.io/html_2026_1218_3/json/01_banchan.json")
+   fetch("./json/01_banchan.json?v=" + Date.now())
       .then(res => res.json())
       .then(data => {
         const box = document.querySelector(".banchan");
