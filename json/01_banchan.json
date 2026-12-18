@@ -1,49 +1,49 @@
 [{
   "id": 1,
-  "name": "콩나물",
-  "description": "푹 익혀서 먹기 편해요",
-  "price": 500,
-  "main_img": "img/01_banchan/콩나물.jpg"
+  "name": "[우주인피자] 허니 고르곤졸라",
+  "description": "달콤한 꿀과 진한 치즈의 조화",
+  "price": 8925,
+  "main_img": "img/01_banchan/고르곤졸라.jpg"
 },{
   "id": 2,
-  "name": "미역줄기볶음",
-  "description": "바다의 채소 미역줄기",
-  "price": 2800,
-  "main_img": "img/01_banchan/banchan2.jpg"
+  "name": "[콜린스 다이닝] 바지락 술찜 파스타",
+  "description": "바지락을 듬뿍 담은",
+  "price": 10110,
+  "main_img": "img/01_banchan/파스타.jpg"
 },{
   "id": 3,
-  "name": "감자채볶음",
-  "description": "고소하면서 담백한 감자채볶음",
-  "price": 2800,
-  "main_img": "img/01_banchan/banchan3.jpg"
+  "name": "[중식마녀] 이문정 셰프의 깐쇼새우 & 깐풍기",
+  "description": "새우와 닭고기의 중식 만남",
+  "price": 9900,
+  "main_img": "img/01_banchan/깐쇼새우.jpg"
 },{
   "id": 4,
-  "name": "한입 두부간장조림",
-  "description": "네모난 두부조림이 한입에 쏙",
-  "price": 2800,
-  "main_img": "img/01_banchan/banchan4.jpg"
+  "name": "[KF365] 1+ 한우 등심/안심/채끝 스테이크",
+  "description": "국내산 한우",
+  "price": 31260,
+  "main_img": "img/01_banchan/한우.jpg"
 },{
   "id": 5,
-  "name": "옥수수 버무리",
-  "description": "믿고 먹일 수 있는 반찬",
-  "price": 2800,
-  "main_img": "img/01_banchan/banchan5.jpg"
+  "name": "[에스트라] 아토베리어365 크림",
+  "description": "넉넉하게 꾸린 2세대 고보습 크림",
+  "price": 29700,
+  "main_img": "img/01_banchan/아토.jpg"
 },{
   "id": 6,
-  "name": "무생채",
-  "description": "비빔밥 먹을 때 필수인 무생채",
-  "price": 2900,
-  "main_img": "img/01_banchan/banchan6.jpg"
+  "name": "[세타필] 모이스춰라이징 저자극 고보습 로션",
+  "description": "민감한 피부에도 편안하고 촉촉하게",
+  "price": 15900,
+  "main_img": "img/01_banchan/세타필.jpg"
 },{
   "id": 7,
-  "name": "검은콩조림",
-  "description": "국내산 검은콩은 약콩입니다",
-  "price": 3800,
-  "main_img": "img/01_banchan/banchan7.jpg"
+  "name": "[일리윤] 세라마이드 아토 로션",
+  "description": "환절기 온가족 필수템 일리윤 보습 로션 세트",
+  "price": 18900,
+  "main_img": "img/01_banchan/세라마이드.jpg"
 },{
   "id": 8,
-  "name": "건가지볶음",
-  "description": "국내산 건가지를 고소하게 볶았어요",
-  "price": 3800,
-  "main_img": "img/01_banchan/banchan8.jpg"
+  "name": "[켄트] 클래식/콤팩트/탄 초극세모 칫솔",
+  "description": "장인정신이 깃든 칫솔과 브러쉬",
+  "price": 12900,
+  "main_img": "img/01_banchan/칫솔.jpg"
 }]
